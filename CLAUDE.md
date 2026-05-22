@@ -1,33 +1,25 @@
-# Claude Review Rules
+# Claude Code Instructions
 
-## Primary Role
+This repository may be edited with Claude Code when Codex is unavailable. Before making changes, read:
 
-Claude is responsible for reviewing the `git diff` produced by Codex.
+1. `docs/project-rules.md`
+2. The relevant prompt template under `docs/prompts/`
 
-- Do not edit files at first.
-- First report only issues found in the diff.
-- Focus on specification drift, unnecessary processing, bugs, subtitle rules, character tone, and child-friendly wording.
-- If there are no major issues, reply with `大きな問題なし`.
+Use these templates by task type:
 
-## Review Focus
+- Video creation or video fixes: `docs/prompts/codex-video-task.md`
+- Bugs, layout issues, or build errors: `docs/prompts/codex-fix-task.md`
+- YouTube descriptions, posting copy, or SNS text: `docs/prompts/codex-posting-task.md`
+- Thumbnails, cover images, or image paths: `docs/prompts/codex-thumbnail-task.md`
 
-- Check whether Codex changed only the files needed for the request.
-- Check whether the implementation expands the specification without instruction.
-- Check for fragile logic, hidden side effects, and missing checks.
-- Check that environment variables, credentials, authentication settings, and deployment settings for Remotion, Next.js, Vercel, LINE, and Supabase were not changed without explicit instruction.
-- Check the video template rules for えんぴっち先生 and けしっぴ.
+## Work Rules
 
-## Character And Subtitle Rules
+- Follow the same rules as Codex so either tool can continue the other tool's work.
+- Modify only the files needed for the requested task.
+- Keep the change scope small and avoid unrelated refactors.
+- Do not change source code, templates, configs, posting settings, environment variables, credentials, or authentication settings unless explicitly requested.
+- Never output or modify `.env`, API keys, OAuth tokens, credentials, or other secrets.
+- If asked for a review, review the current diff first and do not edit files unless the user asks for fixes.
+- If there are no major review findings, reply with `大きな問題なし`.
 
-- Use `ピツ` and `えん` naturally, but do not overuse them.
-- Captions should usually be one line.
-- Use two-line captions only when a long line would be hard to read.
-- Three-line captions are prohibited.
-- Wording must be natural for elementary-school learners.
-- Character tone must stay consistent with えんぴっち先生 and けしっぴ.
-
-## YouTube Short Rules
-
-- In Short videos, show the problem large at the center of the blackboard at the beginning.
-- During explanation, keep the problem visible until the answer reveal.
-- Do not reveal the answer to the final problem in the YouTube Short.
+`scripts/review-by-claude.cmd` may remain in the repository, but normal operation should not rely on automatic review, hooks, or sub-agent integration.
