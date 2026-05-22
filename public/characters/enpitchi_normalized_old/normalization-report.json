@@ -1,0 +1,169 @@
+{
+  "character": "enpitchi",
+  "sourceDirectory": "public/characters/mascot_a",
+  "outputDirectory": "public/characters/enpitchi_normalized",
+  "preview": "output/character-normalization/enpitchi-before-after.png",
+  "base": {
+    "footY": 900,
+    "faceX": 513.13,
+    "faceY": 419.64
+  },
+  "adjustments": [
+    {
+      "character": "enpitchi",
+      "source": "mascot_a",
+      "expression": "normal",
+      "output": "public/characters/enpitchi_normalized/normal.png",
+      "translateX": 0,
+      "translateY": 0,
+      "scale": 1,
+      "footError": 0,
+      "faceErrorX": 0,
+      "faceErrorY": 0
+    },
+    {
+      "character": "enpitchi",
+      "source": "mascot_a",
+      "expression": "smile",
+      "output": "public/characters/enpitchi_normalized/smile.png",
+      "translateX": 25.68,
+      "translateY": 35.34,
+      "scale": 0.9533,
+      "footError": 0,
+      "faceErrorX": -0.14,
+      "faceErrorY": 0
+    },
+    {
+      "character": "enpitchi",
+      "source": "mascot_a",
+      "expression": "thinking",
+      "output": "public/characters/enpitchi_normalized/thinking.png",
+      "translateX": -10.04,
+      "translateY": 5.24,
+      "scale": 0.9843,
+      "footError": 0,
+      "faceErrorX": -0.02,
+      "faceErrorY": 0.07
+    },
+    {
+      "character": "enpitchi",
+      "source": "mascot_a",
+      "expression": "surprised",
+      "output": "public/characters/enpitchi_normalized/surprised.png",
+      "translateX": 8.13,
+      "translateY": -9.42,
+      "scale": 1.0049,
+      "footError": 0,
+      "faceErrorX": -0.05,
+      "faceErrorY": 0.21
+    },
+    {
+      "character": "enpitchi",
+      "source": "mascot_a",
+      "expression": "pointing",
+      "output": "public/characters/enpitchi_normalized/pointing.png",
+      "translateX": 10.64,
+      "translateY": -9.89,
+      "scale": 1.011,
+      "footError": 0,
+      "faceErrorX": -0.1,
+      "faceErrorY": 0.05
+    },
+    {
+      "character": "enpitchi",
+      "source": "mascot_a",
+      "expression": "mouth_open",
+      "output": "public/characters/enpitchi_normalized/mouth_open.png",
+      "translateX": 4.5,
+      "translateY": 2.63,
+      "scale": 0.9927,
+      "footError": 0,
+      "faceErrorX": 0.23,
+      "faceErrorY": -0.11
+    },
+    {
+      "character": "enpitchi",
+      "source": "mascot_a",
+      "expression": "mouth_closed",
+      "output": "public/characters/enpitchi_normalized/mouth_closed.png",
+      "translateX": 9.28,
+      "translateY": 15.18,
+      "scale": 0.9799,
+      "footError": 0,
+      "faceErrorX": 0.11,
+      "faceErrorY": -0.1
+    },
+    {
+      "character": "enpitchi",
+      "source": "mascot_a",
+      "expression": "laughing",
+      "output": "public/characters/enpitchi_normalized/laughing.png",
+      "translateX": 1.57,
+      "translateY": 6.85,
+      "scale": 0.9902,
+      "footError": 0,
+      "faceErrorX": -0.02,
+      "faceErrorY": 0.08
+    },
+    {
+      "character": "enpitchi",
+      "source": "mascot_a",
+      "expression": "crying_big",
+      "output": "public/characters/enpitchi_normalized/crying_big.png",
+      "translateX": 19.49,
+      "translateY": 21.35,
+      "scale": 0.9551,
+      "footError": 0,
+      "faceErrorX": -0.03,
+      "faceErrorY": 0.01
+    },
+    {
+      "character": "enpitchi",
+      "source": "mascot_a",
+      "expression": "joy_big",
+      "output": "public/characters/enpitchi_normalized/joy_big.png",
+      "translateX": 4.58,
+      "translateY": 16.94,
+      "scale": 0.979,
+      "footError": 0,
+      "faceErrorX": 0.26,
+      "faceErrorY": 0.3
+    },
+    {
+      "character": "enpitchi",
+      "source": "mascot_a",
+      "expression": "angry_big",
+      "output": "public/characters/enpitchi_normalized/angry_big.png",
+      "translateX": 0.05,
+      "translateY": -13.98,
+      "scale": 1.0144,
+      "footError": 1,
+      "faceErrorX": 0.08,
+      "faceErrorY": 0.06
+    },
+    {
+      "character": "enpitchi",
+      "source": "mascot_a",
+      "expression": "shy",
+      "output": "public/characters/enpitchi_normalized/shy.png",
+      "translateX": 14.42,
+      "translateY": 36.54,
+      "scale": 0.94,
+      "footError": 2,
+      "faceErrorX": 0.28,
+      "faceErrorY": -3.42
+    },
+    {
+      "character": "enpitchi",
+      "source": "mascot_a",
+      "expression": "fired_up",
+      "output": "public/characters/enpitchi_normalized/fired_up.png",
+      "translateX": 18.62,
+      "translateY": 22.31,
+      "scale": 0.9634,
+      "footError": 0,
+      "faceErrorX": 0.08,
+      "faceErrorY": -0.18
+    }
+  ]
+}

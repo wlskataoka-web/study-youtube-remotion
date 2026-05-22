@@ -1,0 +1,24 @@
+﻿{
+    "baseDirectory":  "public/characters/keshippi_normalized",
+    "preview":  "output/character-normalization/keshippi-manual-refine-before-after.png",
+    "refinements":  [
+                        {
+                            "expression":  "joy_big",
+                            "input":  "output/character-normalization/keshippi-joy_big-before-manual.png",
+                            "output":  "public/characters/keshippi_normalized/joy_big.png",
+                            "translateX":  0,
+                            "translateY":  12,
+                            "scale":  1,
+                            "note":  "Manual face-priority adjustment after automatic normalization"
+                        },
+                        {
+                            "expression":  "fired_up",
+                            "input":  "output/character-normalization/keshippi-fired_up-before-manual.png",
+                            "output":  "public/characters/keshippi_normalized/fired_up.png",
+                            "translateX":  0,
+                            "translateY":  14,
+                            "scale":  1,
+                            "note":  "Manual face-priority adjustment; flame effect ignored for alignment judgement"
+                        }
+                    ]
+}

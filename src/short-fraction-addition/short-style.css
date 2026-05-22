@@ -1,0 +1,479 @@
+.short-bg {
+  background: #f7f0d8;
+  font-family: "Yu Gothic", "YuGothic", "Hiragino Kaku Gothic ProN", sans-serif;
+  color: #1a2b2c;
+  overflow: hidden;
+}
+
+.short-bg * {
+  box-sizing: border-box;
+}
+
+.short-background {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.short-top {
+  position: absolute;
+  top: 58px;
+  left: 70px;
+  right: 70px;
+  height: 86px;
+  color: #fff7d0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 48px;
+  font-weight: 900;
+  letter-spacing: 0;
+  text-shadow:
+    0 4px 0 rgba(44, 28, 12, 0.38),
+    0 0 10px rgba(0, 0, 0, 0.28);
+  z-index: 2;
+}
+
+.short-board {
+  position: absolute;
+  top: 365px;
+  left: 126px;
+  right: 72px;
+  height: 760px;
+  color: #fff8d7;
+  z-index: 2;
+}
+
+.short-board .shared-chalkboard-surface {
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.short-board .shared-chalkboard-surface::before,
+.short-board .shared-chalk-tray {
+  display: none;
+}
+
+.short-board .shared-chalk-content {
+  gap: 42px;
+  padding: 92px 64px 86px;
+}
+
+.short-label {
+  position: absolute;
+  top: 44px;
+  left: 64px;
+  right: 64px;
+  text-align: center;
+  font-size: 42px;
+  font-weight: 900;
+  color: #fff9dc;
+}
+
+.short-formula {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 26px;
+}
+
+.short-formula-single {
+  flex-direction: column;
+  gap: 22px;
+}
+
+.short-comparison-text,
+.short-result-text {
+  font-size: 62px;
+  font-weight: 900;
+  line-height: 1.15;
+  text-align: center;
+}
+
+.short-result-text {
+  color: #ffe889;
+  text-shadow: 0 4px 0 rgba(0, 0, 0, 0.22);
+}
+
+.short-fraction {
+  width: 150px;
+  height: 220px;
+  display: inline-grid;
+  grid-template-rows: 1fr 12px 1fr;
+  align-items: center;
+  justify-items: center;
+  font-size: 92px;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.short-fraction-line {
+  width: 132px;
+  height: 10px;
+  background: #fff9dc;
+  border-radius: 0;
+}
+
+.short-operator,
+.short-question {
+  font-size: 104px;
+  font-weight: 900;
+}
+
+.short-mark {
+  position: absolute;
+  right: 86px;
+  top: 128px;
+  z-index: 2;
+  width: 134px;
+  height: 134px;
+  display: grid;
+  place-items: center;
+  color: #ff4646;
+  font-size: 126px;
+  font-weight: 900;
+  line-height: 1;
+  text-shadow:
+    0 4px 0 rgba(80, 18, 18, 0.44),
+    0 0 14px rgba(255, 245, 220, 0.55);
+  animation: short-board-result-pop 0.32s cubic-bezier(0.2, 1.4, 0.4, 1) both;
+}
+
+.short-note,
+.short-rule,
+.short-rule-emphasis,
+.short-cta-line {
+  font-size: 58px;
+  font-weight: 900;
+  text-align: center;
+  line-height: 1.28;
+}
+
+.short-board-think .shared-chalk-content {
+  justify-content: center;
+  gap: 28px;
+}
+
+.short-countdown-badge {
+  position: absolute;
+  top: 104px;
+  right: 74px;
+  width: 168px;
+  height: 168px;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  place-items: center;
+  padding: 16px 12px 18px;
+  border: 6px solid rgba(255, 249, 220, 0.86);
+  border-radius: 50%;
+  background: rgba(19, 68, 49, 0.64);
+  color: #ffef9a;
+  text-shadow:
+    0 3px 0 rgba(44, 28, 12, 0.46),
+    0 0 10px rgba(0, 0, 0, 0.35);
+  z-index: 3;
+}
+
+.short-countdown-label {
+  font-size: 28px;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.short-count {
+  font-size: 92px;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.short-think-note {
+  color: #ffef9a;
+  font-size: 44px;
+}
+
+.short-hook-board .shared-chalk-content {
+  justify-content: center;
+  padding: 92px 76px 86px;
+}
+
+.short-hook-text {
+  width: 100%;
+  color: #ffef9a;
+  font-size: 74px;
+  font-weight: 900;
+  line-height: 1.16;
+  text-align: center;
+  text-shadow:
+    0 4px 0 rgba(44, 28, 12, 0.42),
+    0 0 12px rgba(0, 0, 0, 0.28);
+}
+
+.short-rule-emphasis {
+  color: #ffef9a;
+  font-size: 74px;
+}
+
+.short-explain-wrap {
+  width: 100%;
+  display: grid;
+  gap: 28px;
+  justify-items: center;
+}
+
+.short-explain-formula {
+  gap: 20px;
+}
+
+.short-explain-formula .short-fraction {
+  width: 128px;
+  height: 188px;
+  font-size: 76px;
+}
+
+.short-explain-formula .short-fraction-line {
+  width: 112px;
+  height: 9px;
+}
+
+.short-explain-formula .short-operator {
+  font-size: 84px;
+}
+
+.short-denominator-highlight {
+  color: #ffef9a;
+  text-shadow:
+    0 4px 0 rgba(44, 28, 12, 0.46),
+    0 0 14px rgba(255, 239, 154, 0.55);
+}
+
+.short-numerator-highlight {
+  color: #9fe8ff;
+  text-shadow:
+    0 4px 0 rgba(14, 48, 62, 0.48),
+    0 0 14px rgba(159, 232, 255, 0.5);
+}
+
+.short-answer-emphasis {
+  transform: scale(1.08);
+}
+
+.short-explain-steps {
+  width: 100%;
+  display: grid;
+  gap: 16px;
+  justify-items: center;
+  font-size: 46px;
+  font-weight: 900;
+  line-height: 1.16;
+  text-align: center;
+}
+
+.short-explain-step {
+  min-width: 520px;
+  padding: 0;
+  color: #fff9dc;
+}
+
+.short-opening-reason-board .shared-chalk-content {
+  justify-content: center;
+  gap: 34px;
+  padding: 92px 64px 86px;
+}
+
+.short-opening-reason-board.is-compact .shared-chalk-content {
+  justify-content: flex-start;
+  gap: 28px;
+  padding-top: 72px;
+}
+
+.short-opening-question {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  color: #fff9dc;
+  font-size: 74px;
+  font-weight: 900;
+  line-height: 1.15;
+  text-align: center;
+}
+
+.short-question-fraction {
+  width: 126px;
+  height: 176px;
+  font-size: 74px;
+}
+
+.short-question-fraction .short-fraction-line,
+.short-fraction.short-question-fraction .short-fraction-line {
+  width: 108px;
+  height: 8px;
+}
+
+.short-opening-reason-board.is-compact .short-opening-question {
+  justify-content: flex-start;
+  gap: 18px;
+  font-size: 52px;
+  text-align: left;
+}
+
+.short-opening-reason-board.is-compact .short-question-fraction {
+  width: 88px;
+  height: 124px;
+  font-size: 52px;
+}
+
+.short-opening-reason-board.is-compact .short-question-fraction .short-fraction-line,
+.short-opening-reason-board.is-compact .short-fraction.short-question-fraction .short-fraction-line {
+  width: 74px;
+  height: 6px;
+}
+
+.short-opening-reason-steps {
+  width: 100%;
+  display: grid;
+  gap: 32px;
+  justify-items: center;
+  padding-top: 18px;
+}
+
+.short-opening-step {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  color: #ffef9a;
+  font-size: 54px;
+  font-weight: 900;
+  line-height: 1.1;
+  text-align: center;
+}
+
+.short-opening-think-step {
+  color: #fff9dc;
+  gap: 22px;
+}
+
+.short-opening-count {
+  width: 88px;
+  height: 88px;
+  display: inline-grid;
+  place-items: center;
+  border: 6px solid rgba(255, 249, 220, 0.86);
+  border-radius: 50%;
+  color: #ffef9a;
+  font-size: 62px;
+  line-height: 1;
+}
+
+.short-opening-comparison {
+  color: #9fe8ff;
+  font-size: 46px;
+  flex-wrap: wrap;
+}
+
+.short-inline-fraction {
+  width: 78px;
+  height: 112px;
+  font-size: 46px;
+}
+
+.short-inline-fraction .short-fraction-line,
+.short-fraction.short-inline-fraction .short-fraction-line {
+  width: 66px;
+  height: 6px;
+}
+
+.short-example-list {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 44px;
+}
+
+.short-example-list .short-fraction {
+  width: 132px;
+  height: 192px;
+  font-size: 78px;
+}
+
+.short-example-list .short-fraction-line {
+  width: 116px;
+  height: 9px;
+}
+
+.short-denominator-step {
+  color: #ffef9a;
+}
+
+.short-numerator-step {
+  color: #9fe8ff;
+  opacity: 0.24;
+}
+
+.short-numerator-step.is-visible {
+  opacity: 1;
+}
+
+.short-board-cta {
+  gap: 28px;
+}
+
+.short-character {
+  position: absolute;
+  bottom: -18px;
+  width: 645px;
+  height: 876px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  z-index: 3;
+}
+
+.short-character-enpitchi {
+  left: -64px;
+}
+
+.short-character-keshippi {
+  right: -64px;
+}
+
+.short-character-image {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 16px 10px rgba(0, 0, 0, 0.18));
+}
+
+.short-caption {
+  --caption-bottom: 650px;
+  --caption-width: 88%;
+  --caption-max-width: 1000px;
+  --caption-font-size: 107px;
+  --caption-line-height: 1.02;
+  overflow-wrap: normal;
+  word-break: keep-all;
+  z-index: 5;
+}
+
+@keyframes short-board-result-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.18) rotate(-8deg);
+  }
+
+  58% {
+    opacity: 1;
+    transform: scale(1.18) rotate(4deg);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1) rotate(0);
+  }
+}

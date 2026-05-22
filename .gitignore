@@ -1,0 +1,11 @@
+node_modules/
+output/
+outputs/
+.remotion/
+dist/
+npm-debug.log*
+remotion-studio*.log
+.env
+.env.local
+credentials.json
+token.json

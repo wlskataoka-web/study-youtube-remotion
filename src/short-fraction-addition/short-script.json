@@ -1,0 +1,200 @@
+[
+  {
+    "id": "short_hook_sns",
+    "speaker": "enpitchi",
+    "duration": 50,
+    "text": "算数チャレンジ！",
+    "questionText": "9/8 は1より大きい？",
+    "captionParts": [
+      "算数チャレンジ！"
+    ],
+    "voiceText": "さんすうチャレンジ",
+    "visual": "hook",
+    "pose": "pointing",
+    "listenerPose": "thinking",
+    "sfx": "pop.mp3",
+    "sfxVolume": 0.16,
+    "audioFile": "audio/generated/shorts/short_hook_sns.wav",
+    "pauseAfterFrames": 4,
+    "audioDurationFrames": 43
+  },
+  {
+    "id": "short_quiz_1",
+    "speaker": "enpitchi",
+    "duration": 108,
+    "text": "9/8 は、1より大きいかな？",
+    "captionParts": [
+      "9/8は1より",
+      "大きいかな？"
+    ],
+    "voiceText": "8分の9は、いちよりおおきいかな",
+    "visual": "quiz1",
+    "pose": "pointing",
+    "listenerPose": "thinking",
+    "sfx": "quiz.mp3",
+    "sfxVolume": 0.25,
+    "audioFile": "audio/generated/shorts/short_quiz_1.wav",
+    "pauseAfterFrames": 10,
+    "audioDurationFrames": 95
+  },
+  {
+    "id": "short_think_1",
+    "speaker": "keshippi",
+    "duration": 83,
+    "text": "分数なのに、1より大きいの？",
+    "captionParts": [
+      "分数なのに",
+      "1より大きいの？"
+    ],
+    "voiceText": "ぶんすうなのに、いちよりおおきいの",
+    "visual": "think1",
+    "pose": "thinking",
+    "listenerPose": "normal",
+    "audioFile": "audio/generated/shorts/short_think_1.wav",
+    "pauseAfterFrames": 8,
+    "audioDurationFrames": 72
+  },
+  {
+    "id": "short_explain_denominator",
+    "speaker": "enpitchi",
+    "duration": 110,
+    "text": "まず、8/8 は1だピツ。",
+    "captionParts": [
+      "8/8は1だピツ"
+    ],
+    "voiceText": "まず、8分の8は、いちだピツ",
+    "visual": "explain",
+    "pose": "pointing",
+    "listenerPose": "normal",
+    "sfx": "pop.mp3",
+    "sfxVolume": 0.12,
+    "audioFile": "audio/generated/shorts/short_explain_denominator.wav",
+    "pauseAfterFrames": 6,
+    "audioDurationFrames": 101
+  },
+  {
+    "id": "short_explain_numerator",
+    "speaker": "enpitchi",
+    "duration": 111,
+    "text": "9/8 は、それより1つ多いえん。",
+    "captionParts": [
+      "それより",
+      "1つ多いえん"
+    ],
+    "voiceText": "8分の9は、それより1つ多いえん",
+    "visual": "explain",
+    "pose": "pointing",
+    "listenerPose": "normal",
+    "audioFile": "audio/generated/shorts/short_explain_numerator.wav",
+    "pauseAfterFrames": 10,
+    "audioDurationFrames": 98
+  },
+  {
+    "id": "short_confirm_think",
+    "speaker": "keshippi",
+    "duration": 82,
+    "text": "じゃあ、1より大きいってこと？",
+    "captionParts": [
+      "じゃあ、1より",
+      "大きいってこと？"
+    ],
+    "voiceText": "じゃあ、いちよりおおきいってこと",
+    "visual": "explain",
+    "pose": "surprised",
+    "listenerPose": "pointing",
+    "audioFile": "audio/generated/shorts/short_confirm_think.wav",
+    "pauseAfterFrames": 10,
+    "audioDurationFrames": 69
+  },
+  {
+    "id": "short_answer_1",
+    "speaker": "enpitchi",
+    "duration": 93,
+    "text": "だから答えは、1より大きい！",
+    "captionParts": [
+      "答えは",
+      "1より大きい！"
+    ],
+    "voiceText": "だから答えは、いちよりおおきい",
+    "visual": "answer1",
+    "pose": "laughing",
+    "listenerPose": "surprised",
+    "sfx": "correct.mp3",
+    "sfxVolume": 0.28,
+    "audioFile": "audio/generated/shorts/short_answer_1_sns.wav",
+    "pauseAfterFrames": 8,
+    "audioDurationFrames": 82
+  },
+  {
+    "id": "short_explain_answer",
+    "speaker": "enpitchi",
+    "duration": 147,
+    "text": "仮分数は、分子が分母と同じ、または大きい分数。",
+    "captionParts": [
+      "分子が分母と同じ",
+      "または大きい分数"
+    ],
+    "voiceText": "かぶんすうは、ぶんしがぶんぼとおなじ、またはおおきいぶんすう",
+    "visual": "explain",
+    "pose": "pointing",
+    "listenerPose": "normal",
+    "audioFile": "audio/generated/shorts/short_explain_answer.wav",
+    "audioDurationFrames": 144,
+    "pauseAfterFrames": 0
+  },
+  {
+    "id": "short_examples",
+    "speaker": "keshippi",
+    "duration": 160,
+    "text": "4/3、7/5、9/8。ぜんぶ仮分数！",
+    "captionParts": [
+      "4/3、7/5、9/8",
+      "ぜんぶ仮分数！"
+    ],
+    "voiceText": "3分の4、5分の7、8分の9。ぜんぶ、かぶんすう",
+    "visual": "explain",
+    "pose": "laughing",
+    "listenerPose": "pointing",
+    "audioFile": "audio/generated/shorts/short_examples.wav",
+    "audioDurationFrames": 157,
+    "pauseAfterFrames": 0
+  },
+  {
+    "id": "short_quiz_2",
+    "speaker": "enpitchi",
+    "duration": 93,
+    "text": "4/3 は仮分数かな？",
+    "captionParts": [
+      "4/3は仮分数かな？"
+    ],
+    "voiceText": "3分の4は、かぶんすうかな",
+    "visual": "quiz2",
+    "pose": "pointing",
+    "listenerPose": "thinking",
+    "sfx": "quiz.mp3",
+    "sfxVolume": 0.25,
+    "audioFile": "audio/generated/shorts/short_quiz_2.wav",
+    "pauseAfterFrames": 8,
+    "audioDurationFrames": 82
+  },
+  {
+    "id": "short_cta",
+    "speaker": "enpitchi",
+    "duration": 72,
+    "text": "答えはコメントで教えてピツ！",
+    "captionParts": [
+      "答えはコメントで",
+      "教えてピツ！"
+    ],
+    "voiceText": "答えはコメントで教えてピツ",
+    "visual": "cta",
+    "pose": "laughing",
+    "listenerPose": "laughing",
+    "sfx": "level_up.mp3",
+    "sfxVolume": 0.18,
+    "sfxDurationFrames": 70,
+    "audioFile": "audio/generated/shorts/short_cta.wav",
+    "audioDurationFrames": 69,
+    "pauseAfterFrames": 0
+  }
+]

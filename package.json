@@ -1,0 +1,48 @@
+{
+  "name": "study-youtube-remotion",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "remotion studio src/index.ts",
+    "prepare:outputs": "node scripts/ensure-output-dirs.mjs",
+    "organize:outputs": "node scripts/organize-legacy-output.mjs",
+    "build": "npm run build:full",
+    "build:full": "npm run prepare:outputs -- && remotion render src/index.ts FractionAddition outputs/videos/full/fraction-addition.mp4",
+    "build:short": "npm run build:youtube-short",
+    "build:youtube-short": "npm run prepare:outputs -- && remotion render src/index.ts FractionAdditionYouTubeShort outputs/videos/youtube-short/fraction-addition-youtube-short.mp4",
+    "build:sns-short": "npm run prepare:outputs -- && remotion render src/index.ts FractionAdditionSnsShort outputs/videos/sns-short/fraction-addition-sns-short.mp4",
+    "check:script-audio": "node scripts/check-script-audio.mjs",
+    "check:short-script-audio": "node scripts/check-script-audio.mjs --script src/short-fraction-addition/youtube-short-script.json --manifest src/short-fraction-addition/youtube-audio-manifest.json --audio-prefix audio/generated/shorts",
+    "check:youtube-short-script-audio": "node scripts/check-script-audio.mjs --script src/short-fraction-addition/youtube-short-script.json --manifest src/short-fraction-addition/youtube-audio-manifest.json --audio-prefix audio/generated/shorts",
+    "check:sns-short-script-audio": "node scripts/check-script-audio.mjs --script src/short-fraction-addition/short-script.json --manifest src/short-fraction-addition/audio-manifest.json --audio-prefix audio/generated/shorts",
+    "normalize:characters": "node scripts/normalize-character-pngs.mjs",
+    "refine:keshippi": "powershell -ExecutionPolicy Bypass -File scripts/refine-keshippi-normalized.ps1",
+    "generate:voicevox": "node scripts/generate-voicevox-audio.mjs",
+    "generate:voicevox:short": "node scripts/generate-voicevox-audio.mjs --script src/short-fraction-addition/youtube-short-script.json --manifest src/short-fraction-addition/youtube-audio-manifest.json --audio-prefix audio/generated/shorts",
+    "generate:voicevox:youtube-short": "node scripts/generate-voicevox-audio.mjs --script src/short-fraction-addition/youtube-short-script.json --manifest src/short-fraction-addition/youtube-audio-manifest.json --audio-prefix audio/generated/shorts",
+    "generate:voicevox:sns-short": "node scripts/generate-voicevox-audio.mjs --script src/short-fraction-addition/short-script.json --manifest src/short-fraction-addition/audio-manifest.json --audio-prefix audio/generated/shorts",
+    "voicevox:generate": "node scripts/generate-voicevox-audio.mjs",
+    "voicevox:generate:short": "node scripts/generate-voicevox-audio.mjs --script src/short-fraction-addition/youtube-short-script.json --manifest src/short-fraction-addition/youtube-audio-manifest.json --audio-prefix audio/generated/shorts",
+    "voicevox:generate:youtube-short": "node scripts/generate-voicevox-audio.mjs --script src/short-fraction-addition/youtube-short-script.json --manifest src/short-fraction-addition/youtube-audio-manifest.json --audio-prefix audio/generated/shorts",
+    "voicevox:generate:sns-short": "node scripts/generate-voicevox-audio.mjs --script src/short-fraction-addition/short-script.json --manifest src/short-fraction-addition/audio-manifest.json --audio-prefix audio/generated/shorts",
+    "thumbnail:render:fraction-over-one": "node scripts/thumbnails/render-fraction-over-one-thumbnail.mjs",
+    "posting:auth-google-oauth": "node scripts/posting/auth-google-oauth.mjs",
+    "posting:create-youtube-draft": "node scripts/posting/create-youtube-draft.mjs",
+    "posting:sync-youtube-sheet": "node scripts/posting/sync-youtube-sheet.mjs",
+    "posting:list-approved-youtube": "node scripts/posting/list-approved-youtube-posts.mjs",
+    "posting:youtube-dry-run": "node scripts/posting/upload-approved-youtube-dry-run.mjs",
+    "posting:upload-youtube": "node scripts/posting/upload-approved-youtube.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.290",
+    "@remotion/renderer": "^4.0.290",
+    "remotion": "^4.0.290",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "typescript": "^5.6.3"
+  }
+}

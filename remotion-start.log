@@ -1,0 +1,6 @@
+
+> study-youtube-remotion@0.1.0 start
+> remotion studio src/index.ts
+
+Already running on port 3000.
+Opened browser. Pass --force-new to force a new instance.

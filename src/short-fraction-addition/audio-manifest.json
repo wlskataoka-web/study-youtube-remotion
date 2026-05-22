@@ -1,0 +1,222 @@
+[
+  {
+    "sceneId": "short_hook_sns",
+    "speaker": "enpitchi",
+    "voicevoxName": "ずんだもん",
+    "speakerUuid": "388f246b-8c41-4ac1-8e2d-5d79f3ff56d9",
+    "styleName": "あまあま",
+    "styleId": 1,
+    "text": "算数チャレンジ！",
+    "voiceText": "さんすうチャレンジ",
+    "audioFile": "audio/generated/shorts/short_hook_sns.wav",
+    "duration": 50,
+    "audioDurationFrames": 43,
+    "settings": {
+      "speedScale": 1.2,
+      "pitchScale": 0.04,
+      "intonationScale": 1.46,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  },
+  {
+    "sceneId": "short_quiz_1",
+    "speaker": "enpitchi",
+    "voicevoxName": "ずんだもん",
+    "speakerUuid": "388f246b-8c41-4ac1-8e2d-5d79f3ff56d9",
+    "styleName": "あまあま",
+    "styleId": 1,
+    "text": "9/8 は、1より大きいかな？",
+    "voiceText": "8分の9は、いちよりおおきいかな",
+    "audioFile": "audio/generated/shorts/short_quiz_1.wav",
+    "duration": 108,
+    "audioDurationFrames": 95,
+    "settings": {
+      "speedScale": 1.2,
+      "pitchScale": 0.04,
+      "intonationScale": 1.46,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  },
+  {
+    "sceneId": "short_think_1",
+    "speaker": "keshippi",
+    "voicevoxName": "白上虎太郎",
+    "speakerUuid": "e5020595-5c5d-4e87-b849-270a518d0dcf",
+    "styleName": "おこ",
+    "styleId": 34,
+    "text": "分数なのに、1より大きいの？",
+    "voiceText": "ぶんすうなのに、いちよりおおきいの",
+    "audioFile": "audio/generated/shorts/short_think_1.wav",
+    "duration": 83,
+    "audioDurationFrames": 72,
+    "settings": {
+      "speedScale": 1.09,
+      "pitchScale": 0.03,
+      "intonationScale": 1.53,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  },
+  {
+    "sceneId": "short_explain_denominator",
+    "speaker": "enpitchi",
+    "voicevoxName": "ずんだもん",
+    "speakerUuid": "388f246b-8c41-4ac1-8e2d-5d79f3ff56d9",
+    "styleName": "あまあま",
+    "styleId": 1,
+    "text": "まず、8/8 は1だピツ。",
+    "voiceText": "まず、8分の8は、いちだピツ",
+    "audioFile": "audio/generated/shorts/short_explain_denominator.wav",
+    "duration": 110,
+    "audioDurationFrames": 101,
+    "settings": {
+      "speedScale": 1.2,
+      "pitchScale": 0.04,
+      "intonationScale": 1.46,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  },
+  {
+    "sceneId": "short_explain_numerator",
+    "speaker": "enpitchi",
+    "voicevoxName": "ずんだもん",
+    "speakerUuid": "388f246b-8c41-4ac1-8e2d-5d79f3ff56d9",
+    "styleName": "あまあま",
+    "styleId": 1,
+    "text": "9/8 は、それより1つ多いえん。",
+    "voiceText": "8分の9は、それより1つ多いえん",
+    "audioFile": "audio/generated/shorts/short_explain_numerator.wav",
+    "duration": 111,
+    "audioDurationFrames": 98,
+    "settings": {
+      "speedScale": 1.2,
+      "pitchScale": 0.04,
+      "intonationScale": 1.46,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  },
+  {
+    "sceneId": "short_confirm_think",
+    "speaker": "keshippi",
+    "voicevoxName": "白上虎太郎",
+    "speakerUuid": "e5020595-5c5d-4e87-b849-270a518d0dcf",
+    "styleName": "おこ",
+    "styleId": 34,
+    "text": "じゃあ、1より大きいってこと？",
+    "voiceText": "じゃあ、いちよりおおきいってこと",
+    "audioFile": "audio/generated/shorts/short_confirm_think.wav",
+    "duration": 82,
+    "audioDurationFrames": 69,
+    "settings": {
+      "speedScale": 1.09,
+      "pitchScale": 0.03,
+      "intonationScale": 1.53,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  },
+  {
+    "sceneId": "short_answer_1",
+    "speaker": "enpitchi",
+    "voicevoxName": "ずんだもん",
+    "speakerUuid": "388f246b-8c41-4ac1-8e2d-5d79f3ff56d9",
+    "styleName": "あまあま",
+    "styleId": 1,
+    "text": "だから答えは、1より大きい！",
+    "voiceText": "だから答えは、いちよりおおきい",
+    "audioFile": "audio/generated/shorts/short_answer_1_sns.wav",
+    "duration": 93,
+    "audioDurationFrames": 82,
+    "settings": {
+      "speedScale": 1.2,
+      "pitchScale": 0.04,
+      "intonationScale": 1.46,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  },
+  {
+    "sceneId": "short_explain_answer",
+    "speaker": "enpitchi",
+    "voicevoxName": "ずんだもん",
+    "speakerUuid": "388f246b-8c41-4ac1-8e2d-5d79f3ff56d9",
+    "styleName": "あまあま",
+    "styleId": 1,
+    "text": "仮分数は、分子が分母と同じ、または大きい分数。",
+    "voiceText": "かぶんすうは、ぶんしがぶんぼとおなじ、またはおおきいぶんすう",
+    "audioFile": "audio/generated/shorts/short_explain_answer.wav",
+    "duration": 147,
+    "audioDurationFrames": 144,
+    "settings": {
+      "speedScale": 1.2,
+      "pitchScale": 0.04,
+      "intonationScale": 1.46,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  },
+  {
+    "sceneId": "short_examples",
+    "speaker": "keshippi",
+    "voicevoxName": "白上虎太郎",
+    "speakerUuid": "e5020595-5c5d-4e87-b849-270a518d0dcf",
+    "styleName": "おこ",
+    "styleId": 34,
+    "text": "4/3、7/5、9/8。ぜんぶ仮分数！",
+    "voiceText": "3分の4、5分の7、8分の9。ぜんぶ、かぶんすう",
+    "audioFile": "audio/generated/shorts/short_examples.wav",
+    "duration": 160,
+    "audioDurationFrames": 157,
+    "settings": {
+      "speedScale": 1.09,
+      "pitchScale": 0.03,
+      "intonationScale": 1.53,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  },
+  {
+    "sceneId": "short_quiz_2",
+    "speaker": "enpitchi",
+    "voicevoxName": "ずんだもん",
+    "speakerUuid": "388f246b-8c41-4ac1-8e2d-5d79f3ff56d9",
+    "styleName": "あまあま",
+    "styleId": 1,
+    "text": "4/3 は仮分数かな？",
+    "voiceText": "3分の4は、かぶんすうかな",
+    "audioFile": "audio/generated/shorts/short_quiz_2.wav",
+    "duration": 93,
+    "audioDurationFrames": 82,
+    "settings": {
+      "speedScale": 1.2,
+      "pitchScale": 0.04,
+      "intonationScale": 1.46,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  },
+  {
+    "sceneId": "short_cta",
+    "speaker": "enpitchi",
+    "voicevoxName": "ずんだもん",
+    "speakerUuid": "388f246b-8c41-4ac1-8e2d-5d79f3ff56d9",
+    "styleName": "あまあま",
+    "styleId": 1,
+    "text": "答えはコメントで教えてピツ！",
+    "voiceText": "答えはコメントで教えてピツ",
+    "audioFile": "audio/generated/shorts/short_cta.wav",
+    "duration": 72,
+    "audioDurationFrames": 69,
+    "settings": {
+      "speedScale": 1.2,
+      "pitchScale": 0.04,
+      "intonationScale": 1.46,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  }
+]

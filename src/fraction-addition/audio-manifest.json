@@ -1,0 +1,622 @@
+[
+  {
+    "sceneId": "opening_theme",
+    "speaker": "enpitchi",
+    "voicevoxName": "ずんだもん",
+    "speakerUuid": "388f246b-8c41-4ac1-8e2d-5d79f3ff56d9",
+    "styleName": "あまあま",
+    "styleId": 1,
+    "text": "今日は仮分数を学ぶピツ！",
+    "voiceText": "今日は、かぶんすうを学ぶピツ",
+    "audioFile": "audio/generated/opening_theme.wav",
+    "duration": 79,
+    "audioDurationFrames": 76,
+    "settings": {
+      "speedScale": 1.2,
+      "pitchScale": 0.04,
+      "intonationScale": 1.46,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  },
+  {
+    "sceneId": "first_quiz_question",
+    "speaker": "enpitchi",
+    "voicevoxName": "ずんだもん",
+    "speakerUuid": "388f246b-8c41-4ac1-8e2d-5d79f3ff56d9",
+    "styleName": "あまあま",
+    "styleId": 1,
+    "text": "4/3 は、1より大きいかな？",
+    "voiceText": "3分の4は、いちよりおおきいかな",
+    "audioFile": "audio/generated/first_quiz_question.wav",
+    "duration": 97,
+    "audioDurationFrames": 94,
+    "settings": {
+      "speedScale": 1.2,
+      "pitchScale": 0.04,
+      "intonationScale": 1.46,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  },
+  {
+    "sceneId": "first_quiz_think",
+    "speaker": "keshippi",
+    "voicevoxName": "白上虎太郎",
+    "speakerUuid": "e5020595-5c5d-4e87-b849-270a518d0dcf",
+    "styleName": "おこ",
+    "styleId": 34,
+    "text": "分数って、1より小さいんじゃないの？",
+    "voiceText": "ぶんすうって、いちより小さいんじゃないの",
+    "audioFile": "audio/generated/first_quiz_think.wav",
+    "duration": 91,
+    "audioDurationFrames": 88,
+    "settings": {
+      "speedScale": 1.09,
+      "pitchScale": 0.03,
+      "intonationScale": 1.53,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  },
+  {
+    "sceneId": "answer_one",
+    "speaker": "enpitchi",
+    "voicevoxName": "ずんだもん",
+    "speakerUuid": "388f246b-8c41-4ac1-8e2d-5d79f3ff56d9",
+    "styleName": "あまあま",
+    "styleId": 1,
+    "text": "3/3 は、ぴったり1だピツ。",
+    "voiceText": "3分の3は、ぴったりいちだピツ",
+    "audioFile": "audio/generated/answer_one.wav",
+    "duration": 95,
+    "audioDurationFrames": 92,
+    "settings": {
+      "speedScale": 1.2,
+      "pitchScale": 0.04,
+      "intonationScale": 1.46,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  },
+  {
+    "sceneId": "answer_compare",
+    "speaker": "enpitchi",
+    "voicevoxName": "ずんだもん",
+    "speakerUuid": "388f246b-8c41-4ac1-8e2d-5d79f3ff56d9",
+    "styleName": "あまあま",
+    "styleId": 1,
+    "text": "4/3 は 3/3 より大きい。",
+    "voiceText": "3分の4は、3分の3よりおおきい",
+    "audioFile": "audio/generated/answer_compare.wav",
+    "duration": 107,
+    "audioDurationFrames": 104,
+    "settings": {
+      "speedScale": 1.2,
+      "pitchScale": 0.04,
+      "intonationScale": 1.46,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  },
+  {
+    "sceneId": "answer_improper",
+    "speaker": "enpitchi",
+    "voicevoxName": "ずんだもん",
+    "speakerUuid": "388f246b-8c41-4ac1-8e2d-5d79f3ff56d9",
+    "styleName": "あまあま",
+    "styleId": 1,
+    "text": "だから 4/3 は、1より大きい仮分数。",
+    "voiceText": "だから3分の4は、いちよりおおきい、かぶんすう",
+    "audioFile": "audio/generated/answer_improper.wav",
+    "duration": 133,
+    "audioDurationFrames": 130,
+    "settings": {
+      "speedScale": 1.2,
+      "pitchScale": 0.04,
+      "intonationScale": 1.46,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  },
+  {
+    "sceneId": "basic_rule_terms",
+    "speaker": "enpitchi",
+    "voicevoxName": "ずんだもん",
+    "speakerUuid": "388f246b-8c41-4ac1-8e2d-5d79f3ff56d9",
+    "styleName": "あまあま",
+    "styleId": 1,
+    "text": "読み方は、かぶんすうだピツ。",
+    "voiceText": "読み方は、かぶんすうだピツ",
+    "audioFile": "audio/generated/basic_rule_terms.wav",
+    "duration": 75,
+    "audioDurationFrames": 72,
+    "settings": {
+      "speedScale": 1.2,
+      "pitchScale": 0.04,
+      "intonationScale": 1.46,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  },
+  {
+    "sceneId": "basic_rule_definition",
+    "speaker": "enpitchi",
+    "voicevoxName": "ずんだもん",
+    "speakerUuid": "388f246b-8c41-4ac1-8e2d-5d79f3ff56d9",
+    "styleName": "あまあま",
+    "styleId": 1,
+    "text": "分子が分母と同じか、大きい分数を仮分数というピツ。",
+    "voiceText": "ぶんしがぶんぼとおなじか、おおきいぶんすうを、かぶんすうというピツ",
+    "audioFile": "audio/generated/basic_rule_definition.wav",
+    "duration": 155,
+    "audioDurationFrames": 152,
+    "settings": {
+      "speedScale": 1.2,
+      "pitchScale": 0.04,
+      "intonationScale": 1.46,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  },
+  {
+    "sceneId": "basic_rule_parts",
+    "speaker": "enpitchi",
+    "voicevoxName": "ずんだもん",
+    "speakerUuid": "388f246b-8c41-4ac1-8e2d-5d79f3ff56d9",
+    "styleName": "あまあま",
+    "styleId": 1,
+    "text": "上の数が分子、下の数が分母だよ。",
+    "voiceText": "上のかずがぶんし、下のかずがぶんぼだよ",
+    "audioFile": "audio/generated/basic_rule_parts.wav",
+    "duration": 104,
+    "audioDurationFrames": 101,
+    "settings": {
+      "speedScale": 1.2,
+      "pitchScale": 0.04,
+      "intonationScale": 1.46,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  },
+  {
+    "sceneId": "example_1_start",
+    "speaker": "enpitchi",
+    "voicevoxName": "ずんだもん",
+    "speakerUuid": "388f246b-8c41-4ac1-8e2d-5d79f3ff56d9",
+    "styleName": "あまあま",
+    "styleId": 1,
+    "text": "例題1。4/3 は仮分数かな？",
+    "voiceText": "れいだい1。3分の4は、かぶんすうかな",
+    "audioFile": "audio/generated/example_1_start.wav",
+    "duration": 123,
+    "audioDurationFrames": 120,
+    "settings": {
+      "speedScale": 1.2,
+      "pitchScale": 0.04,
+      "intonationScale": 1.46,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  },
+  {
+    "sceneId": "example_1_add_one",
+    "speaker": "enpitchi",
+    "voicevoxName": "ずんだもん",
+    "speakerUuid": "388f246b-8c41-4ac1-8e2d-5d79f3ff56d9",
+    "styleName": "あまあま",
+    "styleId": 1,
+    "text": "3マスで1枚完成するスタンプカードだピツ。",
+    "voiceText": "3マスで1枚完成するスタンプカードだピツ",
+    "audioFile": "audio/generated/example_1_add_one.wav",
+    "duration": 107,
+    "audioDurationFrames": 104,
+    "settings": {
+      "speedScale": 1.2,
+      "pitchScale": 0.04,
+      "intonationScale": 1.46,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  },
+  {
+    "sceneId": "example_1_one_check",
+    "speaker": "enpitchi",
+    "voicevoxName": "ずんだもん",
+    "speakerUuid": "388f246b-8c41-4ac1-8e2d-5d79f3ff56d9",
+    "styleName": "あまあま",
+    "styleId": 1,
+    "text": "3/3 で、ぴったり1。",
+    "voiceText": "3分の3で、ぴったりいち",
+    "audioFile": "audio/generated/example_1_one_check.wav",
+    "duration": 85,
+    "audioDurationFrames": 82,
+    "settings": {
+      "speedScale": 1.2,
+      "pitchScale": 0.04,
+      "intonationScale": 1.46,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  },
+  {
+    "sceneId": "example_1_add_two",
+    "speaker": "enpitchi",
+    "voicevoxName": "ずんだもん",
+    "speakerUuid": "388f246b-8c41-4ac1-8e2d-5d79f3ff56d9",
+    "styleName": "あまあま",
+    "styleId": 1,
+    "text": "4/3 は 3/3 より大きい。",
+    "voiceText": "3分の4は、3分の3よりおおきい",
+    "audioFile": "audio/generated/example_1_add_two.wav",
+    "duration": 107,
+    "audioDurationFrames": 104,
+    "settings": {
+      "speedScale": 1.2,
+      "pitchScale": 0.04,
+      "intonationScale": 1.46,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  },
+  {
+    "sceneId": "example_1_answer",
+    "speaker": "enpitchi",
+    "voicevoxName": "ずんだもん",
+    "speakerUuid": "388f246b-8c41-4ac1-8e2d-5d79f3ff56d9",
+    "styleName": "あまあま",
+    "styleId": 1,
+    "text": "だから 4/3 は仮分数だピツ。",
+    "voiceText": "だから3分の4は、かぶんすうだピツ",
+    "audioFile": "audio/generated/example_1_answer.wav",
+    "duration": 99,
+    "audioDurationFrames": 96,
+    "settings": {
+      "speedScale": 1.2,
+      "pitchScale": 0.04,
+      "intonationScale": 1.46,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  },
+  {
+    "sceneId": "example_2_start",
+    "speaker": "enpitchi",
+    "voicevoxName": "ずんだもん",
+    "speakerUuid": "388f246b-8c41-4ac1-8e2d-5d79f3ff56d9",
+    "styleName": "あまあま",
+    "styleId": 1,
+    "text": "7/5 も、短く見てみよう。",
+    "voiceText": "5分の7も、短く見てみよう",
+    "audioFile": "audio/generated/example_2_start.wav",
+    "duration": 84,
+    "audioDurationFrames": 81,
+    "settings": {
+      "speedScale": 1.2,
+      "pitchScale": 0.04,
+      "intonationScale": 1.46,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  },
+  {
+    "sceneId": "example_2_add_two",
+    "speaker": "enpitchi",
+    "voicevoxName": "ずんだもん",
+    "speakerUuid": "388f246b-8c41-4ac1-8e2d-5d79f3ff56d9",
+    "styleName": "あまあま",
+    "styleId": 1,
+    "text": "5個で1セット。5/5 = 1。",
+    "voiceText": "5こで1セット。5分の5は、いち",
+    "audioFile": "audio/generated/example_2_add_two.wav",
+    "duration": 105,
+    "audioDurationFrames": 102,
+    "settings": {
+      "speedScale": 1.2,
+      "pitchScale": 0.04,
+      "intonationScale": 1.46,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  },
+  {
+    "sceneId": "example_2_add_one",
+    "speaker": "enpitchi",
+    "voicevoxName": "ずんだもん",
+    "speakerUuid": "388f246b-8c41-4ac1-8e2d-5d79f3ff56d9",
+    "styleName": "あまあま",
+    "styleId": 1,
+    "text": "7/5 は 5/5 より大きい。",
+    "voiceText": "5分の7は、5分の5よりおおきい",
+    "audioFile": "audio/generated/example_2_add_one.wav",
+    "duration": 91,
+    "audioDurationFrames": 88,
+    "settings": {
+      "speedScale": 1.2,
+      "pitchScale": 0.04,
+      "intonationScale": 1.46,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  },
+  {
+    "sceneId": "example_2_answer",
+    "speaker": "enpitchi",
+    "voicevoxName": "ずんだもん",
+    "speakerUuid": "388f246b-8c41-4ac1-8e2d-5d79f3ff56d9",
+    "styleName": "あまあま",
+    "styleId": 1,
+    "text": "だから 7/5 も仮分数。",
+    "voiceText": "だから5分の7も、かぶんすう",
+    "audioFile": "audio/generated/example_2_answer.wav",
+    "duration": 82,
+    "audioDurationFrames": 79,
+    "settings": {
+      "speedScale": 1.2,
+      "pitchScale": 0.04,
+      "intonationScale": 1.46,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  },
+  {
+    "sceneId": "example_3_start",
+    "speaker": "enpitchi",
+    "voicevoxName": "ずんだもん",
+    "speakerUuid": "388f246b-8c41-4ac1-8e2d-5d79f3ff56d9",
+    "styleName": "あまあま",
+    "styleId": 1,
+    "text": "9/8 も見てみるピツ。",
+    "voiceText": "8分の9も見てみるピツ",
+    "audioFile": "audio/generated/example_3_start.wav",
+    "duration": 66,
+    "audioDurationFrames": 63,
+    "settings": {
+      "speedScale": 1.2,
+      "pitchScale": 0.04,
+      "intonationScale": 1.46,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  },
+  {
+    "sceneId": "example_3_add_three",
+    "speaker": "enpitchi",
+    "voicevoxName": "ずんだもん",
+    "speakerUuid": "388f246b-8c41-4ac1-8e2d-5d79f3ff56d9",
+    "styleName": "あまあま",
+    "styleId": 1,
+    "text": "8マスで1周。8/8 で1。",
+    "voiceText": "8マスで1しゅう。8分の8でいち",
+    "audioFile": "audio/generated/example_3_add_three.wav",
+    "duration": 103,
+    "audioDurationFrames": 100,
+    "settings": {
+      "speedScale": 1.2,
+      "pitchScale": 0.04,
+      "intonationScale": 1.46,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  },
+  {
+    "sceneId": "example_3_add_two",
+    "speaker": "enpitchi",
+    "voicevoxName": "ずんだもん",
+    "speakerUuid": "388f246b-8c41-4ac1-8e2d-5d79f3ff56d9",
+    "styleName": "あまあま",
+    "styleId": 1,
+    "text": "9/8 は 8/8 より大きい。",
+    "voiceText": "8分の9は、8分の8よりおおきい",
+    "audioFile": "audio/generated/example_3_add_two.wav",
+    "duration": 107,
+    "audioDurationFrames": 104,
+    "settings": {
+      "speedScale": 1.2,
+      "pitchScale": 0.04,
+      "intonationScale": 1.46,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  },
+  {
+    "sceneId": "example_3_answer",
+    "speaker": "enpitchi",
+    "voicevoxName": "ずんだもん",
+    "speakerUuid": "388f246b-8c41-4ac1-8e2d-5d79f3ff56d9",
+    "styleName": "あまあま",
+    "styleId": 1,
+    "text": "だから 9/8 も仮分数。",
+    "voiceText": "だから8分の9も、かぶんすう",
+    "audioFile": "audio/generated/example_3_answer.wav",
+    "duration": 86,
+    "audioDurationFrames": 83,
+    "settings": {
+      "speedScale": 1.2,
+      "pitchScale": 0.04,
+      "intonationScale": 1.46,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  },
+  {
+    "sceneId": "same_question",
+    "speaker": "keshippi",
+    "voicevoxName": "白上虎太郎",
+    "speakerUuid": "e5020595-5c5d-4e87-b849-270a518d0dcf",
+    "styleName": "おこ",
+    "styleId": 34,
+    "text": "1ぴったりでも仮分数なの？",
+    "voiceText": "いちぴったりでも、かぶんすうなの",
+    "audioFile": "audio/generated/same_question.wav",
+    "duration": 78,
+    "audioDurationFrames": 75,
+    "settings": {
+      "speedScale": 1.09,
+      "pitchScale": 0.03,
+      "intonationScale": 1.53,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  },
+  {
+    "sceneId": "same_answer",
+    "speaker": "enpitchi",
+    "voicevoxName": "ずんだもん",
+    "speakerUuid": "388f246b-8c41-4ac1-8e2d-5d79f3ff56d9",
+    "styleName": "あまあま",
+    "styleId": 1,
+    "text": "そうだピツ！同じ場合も仮分数に入るえん。",
+    "voiceText": "そうだピツ。おなじ場合も、かぶんすうに入るえん",
+    "audioFile": "audio/generated/same_answer.wav",
+    "duration": 124,
+    "audioDurationFrames": 121,
+    "settings": {
+      "speedScale": 1.2,
+      "pitchScale": 0.04,
+      "intonationScale": 1.46,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  },
+  {
+    "sceneId": "common_misunderstanding",
+    "speaker": "enpitchi",
+    "voicevoxName": "ずんだもん",
+    "speakerUuid": "388f246b-8c41-4ac1-8e2d-5d79f3ff56d9",
+    "styleName": "あまあま",
+    "styleId": 1,
+    "text": "分数は、いつも1より小さいわけではないよ。",
+    "voiceText": "ぶんすうは、いつもいちより小さいわけではないよ",
+    "audioFile": "audio/generated/common_misunderstanding.wav",
+    "duration": 116,
+    "audioDurationFrames": 113,
+    "settings": {
+      "speedScale": 1.2,
+      "pitchScale": 0.04,
+      "intonationScale": 1.46,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  },
+  {
+    "sceneId": "common_misunderstanding_rule",
+    "speaker": "enpitchi",
+    "voicevoxName": "ずんだもん",
+    "speakerUuid": "388f246b-8c41-4ac1-8e2d-5d79f3ff56d9",
+    "styleName": "あまあま",
+    "styleId": 1,
+    "text": "同じなら1。分子が大きければ1をこえる。",
+    "voiceText": "おなじならいち。ぶんしが大きければ、いちをこえる",
+    "audioFile": "audio/generated/common_misunderstanding_rule.wav",
+    "duration": 135,
+    "audioDurationFrames": 132,
+    "settings": {
+      "speedScale": 1.2,
+      "pitchScale": 0.04,
+      "intonationScale": 1.46,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  },
+  {
+    "sceneId": "mini_quiz_question",
+    "speaker": "enpitchi",
+    "voicevoxName": "ずんだもん",
+    "speakerUuid": "388f246b-8c41-4ac1-8e2d-5d79f3ff56d9",
+    "styleName": "あまあま",
+    "styleId": 1,
+    "text": "6/6 は仮分数かな？",
+    "voiceText": "6分の6は、かぶんすうかな",
+    "audioFile": "audio/generated/mini_quiz_question.wav",
+    "duration": 82,
+    "audioDurationFrames": 79,
+    "settings": {
+      "speedScale": 1.2,
+      "pitchScale": 0.04,
+      "intonationScale": 1.46,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  },
+  {
+    "sceneId": "mini_quiz_think",
+    "speaker": "keshippi",
+    "voicevoxName": "白上虎太郎",
+    "speakerUuid": "e5020595-5c5d-4e87-b849-270a518d0dcf",
+    "styleName": "おこ",
+    "styleId": 34,
+    "text": "分子と分母が同じだね。",
+    "voiceText": "ぶんしとぶんぼがおなじだね",
+    "audioFile": "audio/generated/mini_quiz_think.wav",
+    "duration": 55,
+    "audioDurationFrames": 52,
+    "settings": {
+      "speedScale": 1.09,
+      "pitchScale": 0.03,
+      "intonationScale": 1.53,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  },
+  {
+    "sceneId": "mini_quiz_answer",
+    "speaker": "enpitchi",
+    "voicevoxName": "ずんだもん",
+    "speakerUuid": "388f246b-8c41-4ac1-8e2d-5d79f3ff56d9",
+    "styleName": "あまあま",
+    "styleId": 1,
+    "text": "答えは仮分数。同じだからだピツ。",
+    "voiceText": "答えは、かぶんすう。おなじだからだピツ",
+    "audioFile": "audio/generated/mini_quiz_answer.wav",
+    "duration": 109,
+    "audioDurationFrames": 106,
+    "settings": {
+      "speedScale": 1.2,
+      "pitchScale": 0.04,
+      "intonationScale": 1.46,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  },
+  {
+    "sceneId": "summary_terms",
+    "speaker": "enpitchi",
+    "voicevoxName": "ずんだもん",
+    "speakerUuid": "388f246b-8c41-4ac1-8e2d-5d79f3ff56d9",
+    "styleName": "あまあま",
+    "styleId": 1,
+    "text": "分子が分母と同じ、または大きい。",
+    "voiceText": "ぶんしがぶんぼとおなじ、またはおおきい",
+    "audioFile": "audio/generated/summary_terms.wav",
+    "duration": 95,
+    "audioDurationFrames": 92,
+    "settings": {
+      "speedScale": 1.2,
+      "pitchScale": 0.04,
+      "intonationScale": 1.46,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  },
+  {
+    "sceneId": "ending_next",
+    "speaker": "enpitchi",
+    "voicevoxName": "ずんだもん",
+    "speakerUuid": "388f246b-8c41-4ac1-8e2d-5d79f3ff56d9",
+    "styleName": "あまあま",
+    "styleId": 1,
+    "text": "これが仮分数だピツ！",
+    "voiceText": "これが、かぶんすうだピツ",
+    "audioFile": "audio/generated/ending_next.wav",
+    "duration": 70,
+    "audioDurationFrames": 67,
+    "settings": {
+      "speedScale": 1.2,
+      "pitchScale": 0.04,
+      "intonationScale": 1.46,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  }
+]

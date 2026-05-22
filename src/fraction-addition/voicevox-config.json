@@ -1,0 +1,29 @@
+{
+  "engineUrl": "http://127.0.0.1:50021",
+  "fps": 30,
+  "audioFramePadding": 3,
+  "voices": {
+    "enpitchi": {
+      "voicevoxName": "ずんだもん",
+      "speakerUuid": "388f246b-8c41-4ac1-8e2d-5d79f3ff56d9",
+      "styleName": "あまあま",
+      "styleId": 1,
+      "speedScale": 1.2,
+      "pitchScale": 0.04,
+      "intonationScale": 1.46,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    },
+    "keshippi": {
+      "voicevoxName": "白上虎太郎",
+      "speakerUuid": "e5020595-5c5d-4e87-b849-270a518d0dcf",
+      "styleName": "おこ",
+      "styleId": 34,
+      "speedScale": 1.09,
+      "pitchScale": 0.03,
+      "intonationScale": 1.53,
+      "volumeScale": 1,
+      "pauseLengthScale": 1
+    }
+  }
+}

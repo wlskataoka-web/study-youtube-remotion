@@ -1,0 +1,30 @@
+.study-caption {
+  position: absolute;
+  left: 50%;
+  bottom: var(--caption-bottom, 142px);
+  width: var(--caption-width, 54%);
+  max-width: var(--caption-max-width, 960px);
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #ffffff;
+  font-size: var(--caption-font-size, 70px);
+  font-weight: 900;
+  line-height: var(--caption-line-height, 1.08);
+  text-align: center;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+  transform: translateX(-50%);
+  text-shadow:
+    -2px -2px 0 rgba(25, 50, 77, 0.9),
+    2px -2px 0 rgba(25, 50, 77, 0.9),
+    -2px 2px 0 rgba(25, 50, 77, 0.9),
+    2px 2px 0 rgba(25, 50, 77, 0.9),
+    0 5px 12px rgba(0, 0, 0, 0.55);
+  z-index: 3;
+}
