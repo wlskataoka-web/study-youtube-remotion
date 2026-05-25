@@ -72,19 +72,18 @@ npm.cmd run organize:outputs
 NumberComparison（固定ファイル名・YouTube自動投稿用）:
 
 ```powershell
-# 本編 → output/full/number-comparison-test-full.mp4
+# 本編 → G:\マイドライブ\えんぴっち\number-comparison-test-full.mp4
 npm.cmd run build:number-comparison
 
-# YouTubeショート → output/youtube-short/number-comparison-test-youtube-short.mp4
+# YouTubeショート → G:\マイドライブ\えんぴっち\number-comparison-test-youtube-short.mp4
 npm.cmd run build:number-comparison:youtube-short
 
 # SNSショート（YouTube自動投稿対象外）→ output/sns-short/number-comparison-test-sns-short.mp4
 npm.cmd run build:number-comparison:sns-short
 ```
 
-出力後、2つのファイル（`number-comparison-test-full.mp4` / `number-comparison-test-youtube-short.mp4`）を
-Google Drive 投稿用フォルダ（「えんぴっち」）にコピーすること。Drive パスが確定したら build スクリプトの
-出力先を直接 Drive フォルダに変更するか、`copy:to-drive` スクリプトを追加する。
+本編・YouTubeショートは Google Drive 投稿用フォルダ（`G:\マイドライブ\えんぴっち`）に直接出力される。
+SNSショートは `output/sns-short/` に出力し、YouTube自動投稿スキャン対象外として管理する。
 
 MP4 render outputs:
 
