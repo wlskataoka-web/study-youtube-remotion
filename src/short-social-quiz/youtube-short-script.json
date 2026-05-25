@@ -1,0 +1,74 @@
+[
+  {
+    "id": "ssq_hook",
+    "duration": 105,
+    "type": "hook",
+    "text": "鎌倉幕府、1192年で覚えていませんか？",
+    "captionParts": ["鎌倉幕府、1192年で覚えていませんか？"],
+    "headline": "鎌倉幕府",
+    "body": "1192年だけで覚えてない？",
+    "emphasis": ["1192年"],
+    "sfx": "quiz.mp3",
+    "sfxVolume": 0.22
+  },
+  {
+    "id": "ssq_trivia",
+    "duration": 108,
+    "type": "trivia",
+    "text": "実は今は、1185年と説明されることが多いです。",
+    "captionParts": ["実は今は、1185年と説明されることが多いです。"],
+    "headline": "実は今は",
+    "body": "1185年と説明されることが多い",
+    "emphasis": ["1185年"],
+    "sfx": "pop.mp3",
+    "sfxVolume": 0.16
+  },
+  {
+    "id": "ssq_reason",
+    "duration": 156,
+    "type": "reason",
+    "text": "理由は、源頼朝が守護・地頭を置く権利を認められた年だからです。",
+    "captionParts": ["理由は、守護・地頭を置く権利", "源頼朝が認められた年だからです"],
+    "headline": "なぜ？",
+    "body": "源頼朝が守護・地頭を置く権利を認められた年",
+    "emphasis": ["源頼朝", "守護・地頭"],
+    "sfx": "chime.mp3",
+    "sfxVolume": 0.14
+  },
+  {
+    "id": "ssq_test_point",
+    "duration": 180,
+    "type": "testPoint",
+    "text": "テストでは、幕府のしくみが全国に広がった1185年説も押さえましょう。",
+    "captionParts": ["テストでは、1185年説も押さえましょう"],
+    "headline": "テストでは",
+    "body": "幕府のしくみが全国に広がったタイミング",
+    "emphasis": ["1185年説"],
+    "sfx": "level_up.mp3",
+    "sfxVolume": 0.16
+  },
+  {
+    "id": "ssq_summary",
+    "duration": 126,
+    "type": "summary",
+    "text": "鎌倉幕府は、1192年だけと覚えないのがポイントです。",
+    "captionParts": ["1192年だけと覚えないのがポイント"],
+    "headline": "ひとことまとめ",
+    "body": "1192年だけで止めない",
+    "emphasis": ["1192年だけ"],
+    "sfx": "correct.mp3",
+    "sfxVolume": 0.18
+  },
+  {
+    "id": "ssq_line_cta",
+    "duration": 75,
+    "type": "cta",
+    "text": "復習はLINEクイズで軽く確認。",
+    "captionParts": ["復習はLINEクイズで軽く確認"],
+    "headline": "復習",
+    "body": "LINEクイズで軽く確認",
+    "emphasis": ["LINEクイズ"],
+    "sfx": "chime.mp3",
+    "sfxVolume": 0.12
+  }
+]

@@ -5,6 +5,7 @@ This file is the shared rule entry point for Codex and Claude Code. Read this be
 ## Project Shape
 
 - Remotion project for elementary-school math videos.
+- The project is also adding junior-high social studies Shorts as a separate template path. Existing elementary math rules and templates remain in place unless explicitly changed.
 - Main entry: `src/index.ts`.
 - Compositions are defined in `src/Root.tsx`.
 - Current compositions:
@@ -18,8 +19,10 @@ This file is the shared rule entry point for Codex and Claude Code. Read this be
   - `NumberComparison`: full video, 1920x1080.
   - `NumberComparisonYouTubeShort`: YouTube Short, 1080x1920.
   - `NumberComparisonSnsShort`: SNS Short, 1080x1920.
+  - `SocialTriviaShort`: junior-high social studies Short, 1080x1920.
 - Full video files are under `src/fraction-addition/`.
 - Short video files are under `src/short-fraction-addition/`.
+- Social studies Short files are under `src/short-social-quiz/`.
 - Shared components are under `src/components/`.
 - Posting metadata code is under `src/posting/`.
 - Thumbnail code is under `src/thumbnails/`.
@@ -32,6 +35,7 @@ This file is the shared rule entry point for Codex and Claude Code. Read this be
 
 - General video connection and full-video rules: `docs/video-template-rules.md`.
 - Short video rules: `docs/short-video-template.md`.
+- Social studies Short rules: `docs/social-short-template.md`.
 - Posting copy rules: `docs/posting-copy-rules.md`.
 - YouTube posting workflow: `docs/youtube-posting-workflow.md`.
 - Thumbnail rules: `docs/thumbnail-rules.md`.
